@@ -35,8 +35,8 @@ li {
   margin: 0 auto;
 }
 
-.text--purple {
-  color: #6030b1
+.text--vibrantgreen {
+  color: #2a9d8f
 }
 
 /* NAVIGATION BAR */
@@ -63,7 +63,7 @@ nav {
 }
 
 .nav__link--anchor-primary {
-  background-color: #6030b1;
+  background-color: #2a9d8f;
   padding: 8px 20px;
   border-radius: 50px;
   color: white;
@@ -71,12 +71,12 @@ nav {
 }
 
 .nav__link--anchor-primary:hover {
-  background-color: #5d3eff;
+  background-color: #264653;
 }
 
 .personal__logo {
   font-size: 24px;
-  color: #6030b1;
+  color: #2a9d8f;
   margin: 0 12px;
   font-weight: bold;
 }
