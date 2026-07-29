@@ -406,13 +406,16 @@ footer {
   }
 
   .project__description {
-    left: 30px
+    left: 30px;
     padding-right: 30px;
   }
 }
 
-/* Small phones */
+/* SMALL PHONES */
 
 @media (max-width: 480px) {
+  .nav__link:not(:last-child) {
+    display: none;
+  }
 
 }
