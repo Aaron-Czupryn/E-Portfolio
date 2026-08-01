@@ -28,6 +28,11 @@ p{
 a {
   text-decoration: none;
   position: relative;
+  transition: opacity 300ms ease;
+}
+
+i:hover {
+  opacity: 0.5;
 }
 
 .link__hover-effect:after {
@@ -234,6 +239,25 @@ nav {
     opacity: 1;
   }
 }
+
+.wave {
+  display: inline-block;
+  animation: animate-wave 500ms infinite ease-in-out;
+}
+
+@keyframes animate-wave {
+  0% {
+    transform: rotate(0deg);
+    }
+  50% {
+    transform: rotate(30deg);
+    }
+  100% {
+    transform: rotate(0deg);
+    }
+}
+  
+
 
 /* TECH - STACK */
 
